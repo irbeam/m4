@@ -4,5 +4,9 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+anyhow = "1.0"
+eframe = "0.33"
+egui = "0.33.3"
 midly = "0.5"
-midir = "0.10.3"
+midir = { version = "0.10.3", features = ["jack"] }
+rusty_link = "0.4.8"
